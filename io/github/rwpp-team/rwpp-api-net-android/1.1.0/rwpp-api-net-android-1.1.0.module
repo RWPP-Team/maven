@@ -1,0 +1,179 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../rwpp-api-net/1.1.0/rwpp-api-net-1.1.0.module",
+    "group": "io.github.rwpp-team",
+    "module": "rwpp-api-net",
+    "version": "1.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-core",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-coroutines",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-event",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-transport",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "okhttp",
+          "version": {
+            "requires": "5.5.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "rwpp-api-net.aar",
+          "url": "rwpp-api-net-android-1.1.0.aar",
+          "size": 136082,
+          "sha512": "41d97aa812032fda6e3ed5b6bf574613cf31e0c65e1bfdf9857f625668457e682d11d501229b283f2092674864d04cf6093a5db6d80e2bcaa6c877f9ca911cb3",
+          "sha256": "c4e4afbd05463ff294924729b361dee4432f76416bfbdc2843373eccd75d20f2",
+          "sha1": "5e79b92db4cd28fc915dfc7dbb1658b99f240759",
+          "md5": "cae71a96603d604e4e0bef3b88d67d73"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-core",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-coroutines",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-event",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-transport",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "okhttp",
+          "version": {
+            "requires": "5.5.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "com.eclipsesource.minimal-json",
+          "module": "minimal-json",
+          "version": {
+            "requires": "0.9.5"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "rwpp-api-net.aar",
+          "url": "rwpp-api-net-android-1.1.0.aar",
+          "size": 136082,
+          "sha512": "41d97aa812032fda6e3ed5b6bf574613cf31e0c65e1bfdf9857f625668457e682d11d501229b283f2092674864d04cf6093a5db6d80e2bcaa6c877f9ca911cb3",
+          "sha256": "c4e4afbd05463ff294924729b361dee4432f76416bfbdc2843373eccd75d20f2",
+          "sha1": "5e79b92db4cd28fc915dfc7dbb1658b99f240759",
+          "md5": "cae71a96603d604e4e0bef3b88d67d73"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "rwpp-api-net-android-1.1.0-sources.jar",
+          "url": "rwpp-api-net-android-1.1.0-sources.jar",
+          "size": 30916,
+          "sha512": "50f902cfab2ea91be10d174389db7fad6a8fc7da214fcd8024b356855fa907c5c355d524d659b0f0715f4fe509302fc9e0d011301c9473eae43e08cb2f7689a8",
+          "sha256": "5d0eb98c345ad4ecc03505d216478bbc963b8b7dcfa2c483993df878e7dee0a6",
+          "sha1": "bb71aea4675ccd31079c95e31a5c9b794c965a21",
+          "md5": "92c7193f637466c14fc4a94820c21d02"
+        }
+      ]
+    }
+  ]
+}

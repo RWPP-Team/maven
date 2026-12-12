@@ -1,0 +1,200 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../rwpp-api-game/1.2.0/rwpp-api-game-1.2.0.module",
+    "group": "io.github.rwpp-team",
+    "module": "rwpp-api-game",
+    "version": "1.2.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-core",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-coroutines",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-event",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-map",
+          "version": {
+            "requires": "1.0.1"
+          }
+        },
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-net",
+          "version": {
+            "requires": "1.1.0"
+          }
+        },
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-rules",
+          "version": {
+            "requires": "1.1.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "rwpp-api-game-jvm-1.2.0.jar",
+          "url": "rwpp-api-game-jvm-1.2.0.jar",
+          "size": 210734,
+          "sha512": "23c672c7d721de60e9d8c7ee9ea23e98fac8f39b06101d64e2eb9c9b282930adda25070214e6fb6c976cab64d6f3b49fbb37b78ca6304c00937e8b929c9c34ed",
+          "sha256": "a67fbeb67e3e5ae58e8ed971121e3bbde30777c46ed49b65585ce71e9aa13afe",
+          "sha1": "22d191e3d28976b1eb91268f60b516f8068ab6b5",
+          "md5": "2d26875e15c091c04795d22a9dd3c399"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-core",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-coroutines",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-event",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-map",
+          "version": {
+            "requires": "1.0.1"
+          }
+        },
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-net",
+          "version": {
+            "requires": "1.1.0"
+          }
+        },
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-rules",
+          "version": {
+            "requires": "1.1.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "rwpp-api-game-jvm-1.2.0.jar",
+          "url": "rwpp-api-game-jvm-1.2.0.jar",
+          "size": 210734,
+          "sha512": "23c672c7d721de60e9d8c7ee9ea23e98fac8f39b06101d64e2eb9c9b282930adda25070214e6fb6c976cab64d6f3b49fbb37b78ca6304c00937e8b929c9c34ed",
+          "sha256": "a67fbeb67e3e5ae58e8ed971121e3bbde30777c46ed49b65585ce71e9aa13afe",
+          "sha1": "22d191e3d28976b1eb91268f60b516f8068ab6b5",
+          "md5": "2d26875e15c091c04795d22a9dd3c399"
+        }
+      ]
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "rwpp-api-game-jvm-1.2.0-sources.jar",
+          "url": "rwpp-api-game-jvm-1.2.0-sources.jar",
+          "size": 33440,
+          "sha512": "cbf0ca3c54bc7db8bbd783ec3ed8382283e6a85eec87fee1f29ec996a8eebe971c844da9d01fa17f306f4d139927a2a46aa8da24f15a369efa55010f346e89a5",
+          "sha256": "da7844fedf78c818c73e9ba6b85852dace75cd8ad8167d3b821c5405cb113229",
+          "sha1": "3c636d4351a47cd68096f1666b5bacc0e5cf1702",
+          "md5": "cec12cbef9327fbab8ef2778d3abf002"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.rwpp-team",
+    "module": "rwpp-api-ui-coil",
+    "version": "1.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-ui-core",
+          "version": {
+            "requires": "1.1.1"
+          }
+        },
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-map",
+          "version": {
+            "requires": "1.0.1"
+          }
+        },
+        {
+          "group": "io.coil-kt.coil3",
+          "module": "coil-compose",
+          "version": {
+            "requires": "3.6.3"
+          }
+        },
+        {
+          "group": "io.coil-kt.coil3",
+          "module": "coil-network-okhttp",
+          "version": {
+            "requires": "3.6.3"
+          }
+        },
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "okhttp",
+          "version": {
+            "requires": "5.5.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "rwpp-api-ui-coil-metadata-1.0.1.jar",
+          "url": "rwpp-api-ui-coil-1.0.1.jar",
+          "size": 4794,
+          "sha512": "91483a3fbe8af1a6f1ad48577c2f76d752cd49df7273af246b3c87ec5a4bdeb6d970de482f107d69cef930cd60e2ccf7eb8b9c7a41c30fa77c47c1993123da4d",
+          "sha256": "71f901f39f22ac2210fad3d39066ca1c44fd8dbf67c7997079c112d369aa1146",
+          "sha1": "687b74ef2b49d4e0f9ec920b7fe209651b2b1b0c",
+          "md5": "6703f8bb8b2166dad2d43a7ae21cf5a4"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "rwpp-api-ui-coil-kotlin-1.0.1-sources.jar",
+          "url": "rwpp-api-ui-coil-1.0.1-sources.jar",
+          "size": 6613,
+          "sha512": "03cf28167ea18c5c2072101dc49c487eca8f3eb3a46e35c31f06453ebfce8896571e27c5211c1314e43e7c6ebdebc5f698f6969681571f8fa7d0b127cd377d32",
+          "sha256": "58d13581ae634b4b359f2c86c776a3d242bb0a4ebb5cf1eb04174c75a3637e10",
+          "sha1": "419ddc1ee323d87157ff8ac5491a6fd5aee8d4bd",
+          "md5": "579debfacbbd4d9efaad151313731009"
+        }
+      ]
+    },
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-ui-coil-android/1.0.1/rwpp-api-ui-coil-android-1.0.1.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-ui-coil-android",
+        "version": "1.0.1"
+      }
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-ui-coil-android/1.0.1/rwpp-api-ui-coil-android-1.0.1.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-ui-coil-android",
+        "version": "1.0.1"
+      }
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-ui-coil-android/1.0.1/rwpp-api-ui-coil-android-1.0.1.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-ui-coil-android",
+        "version": "1.0.1"
+      }
+    },
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-ui-coil-jvm/1.0.1/rwpp-api-ui-coil-jvm-1.0.1.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-ui-coil-jvm",
+        "version": "1.0.1"
+      }
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-ui-coil-jvm/1.0.1/rwpp-api-ui-coil-jvm-1.0.1.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-ui-coil-jvm",
+        "version": "1.0.1"
+      }
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-ui-coil-jvm/1.0.1/rwpp-api-ui-coil-jvm-1.0.1.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-ui-coil-jvm",
+        "version": "1.0.1"
+      }
+    }
+  ]
+}

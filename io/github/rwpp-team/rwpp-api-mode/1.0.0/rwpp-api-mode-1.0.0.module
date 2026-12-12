@@ -1,0 +1,211 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.rwpp-team",
+    "module": "rwpp-api-mode",
+    "version": "1.0.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-core",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-coroutines",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-event",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-game",
+          "version": {
+            "requires": "1.2.0"
+          }
+        },
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-map",
+          "version": {
+            "requires": "1.0.1"
+          }
+        },
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-net",
+          "version": {
+            "requires": "1.1.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "rwpp-api-mode-metadata-1.0.0.jar",
+          "url": "rwpp-api-mode-1.0.0.jar",
+          "size": 4770,
+          "sha512": "2ca52eda36b92ce59413290fe07fa8b043cb71901de61d9f3cf30aafa60c31ba9222a8ac3355549116465e613ea3929e7ad300b0e8dcaef5d89df84394785e3d",
+          "sha256": "e051a2ee7d36be780795246b25107a370b01ef8013332953e57a778540e24bbf",
+          "sha1": "045eae2c18166cf59fc1835f0a47a31c7248b49a",
+          "md5": "53805e8c4fd44c8d0b6cb4625d9eb2e0"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "rwpp-api-mode-kotlin-1.0.0-sources.jar",
+          "url": "rwpp-api-mode-1.0.0-sources.jar",
+          "size": 24362,
+          "sha512": "f687ca170f55c51e6a2f4fd4682bbaffdd30e06de7685c681633573326a7c73edaa50cf075e293ce8dc5a20c64e9a9fc43d7d97d2b0df268e708c891f201a997",
+          "sha256": "de4537bcbd7f9b4c6415db5ca7116e42ef614040670722c6e737331ff3aa86ea",
+          "sha1": "9cfdf639a7a8ca5dc0c28a4af55fb75f2ae30feb",
+          "md5": "c7f684a48ff2607c3f56471c38f1dec3"
+        }
+      ]
+    },
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-mode-android/1.0.0/rwpp-api-mode-android-1.0.0.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-mode-android",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-mode-android/1.0.0/rwpp-api-mode-android-1.0.0.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-mode-android",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-mode-android/1.0.0/rwpp-api-mode-android-1.0.0.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-mode-android",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-mode-jvm/1.0.0/rwpp-api-mode-jvm-1.0.0.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-mode-jvm",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-mode-jvm/1.0.0/rwpp-api-mode-jvm-1.0.0.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-mode-jvm",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-mode-jvm/1.0.0/rwpp-api-mode-jvm-1.0.0.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-mode-jvm",
+        "version": "1.0.0"
+      }
+    }
+  ]
+}

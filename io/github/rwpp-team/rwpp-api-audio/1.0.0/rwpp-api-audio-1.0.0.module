@@ -1,0 +1,176 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.rwpp-team",
+    "module": "rwpp-api-audio",
+    "version": "1.0.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-core",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "rwpp-api-audio-metadata-1.0.0.jar",
+          "url": "rwpp-api-audio-1.0.0.jar",
+          "size": 4747,
+          "sha512": "47df6bac3cab908de5c450677426eadd905c30e74fdba8e93b3d5f21dc85d7d7194811791bd3331eeb679e6def614edfc6f981798931ff246daa928ccc9fd85d",
+          "sha256": "6bb33ea1b1cb0e8d83f270ebe6866e99f74894a3e10f8c6e759e16ccd34bdcd4",
+          "sha1": "77babf6da775d4930e5515e31487ffc1a92358de",
+          "md5": "caf08d14b139d23e6a9f49598963a2c7"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "rwpp-api-audio-kotlin-1.0.0-sources.jar",
+          "url": "rwpp-api-audio-1.0.0-sources.jar",
+          "size": 2451,
+          "sha512": "3c07ea7d70803eb001393ec7a6dfcdecccb94287aa2e06b98f9cc939a4fdb30810359629d0784c653a6c24a05b446d9bebe4e93bbe369b296e5a22e6e21bd7c1",
+          "sha256": "88575a1329dc812890eccb4b9e6a7e8cdee77b48ec76af704bc3cd8b06ad728c",
+          "sha1": "1b1d4f7ae2683e59cf5dd746e0b07b6e504f78e4",
+          "md5": "612a37f54c269188923c078644788390"
+        }
+      ]
+    },
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-audio-android/1.0.0/rwpp-api-audio-android-1.0.0.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-audio-android",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-audio-android/1.0.0/rwpp-api-audio-android-1.0.0.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-audio-android",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-audio-android/1.0.0/rwpp-api-audio-android-1.0.0.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-audio-android",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-audio-jvm/1.0.0/rwpp-api-audio-jvm-1.0.0.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-audio-jvm",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-audio-jvm/1.0.0/rwpp-api-audio-jvm-1.0.0.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-audio-jvm",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-audio-jvm/1.0.0/rwpp-api-audio-jvm-1.0.0.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-audio-jvm",
+        "version": "1.0.0"
+      }
+    }
+  ]
+}

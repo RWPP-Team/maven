@@ -1,0 +1,223 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.rwpp-team",
+    "module": "rwpp-api-ui-aero",
+    "version": "1.1.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-ui-core",
+          "version": {
+            "requires": "1.1.1"
+          }
+        },
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-ui-theme",
+          "version": {
+            "requires": "1.0.1"
+          }
+        },
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-config",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-game",
+          "version": {
+            "requires": "1.2.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.material3",
+          "module": "material3",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.material",
+          "module": "material-icons-core",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.components",
+          "module": "components-resources",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "io.insert-koin",
+          "module": "koin-compose",
+          "version": {
+            "requires": "4.2.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "rwpp-api-ui-aero-metadata-1.1.1.jar",
+          "url": "rwpp-api-ui-aero-1.1.1.jar",
+          "size": 4830,
+          "sha512": "6e556d9b6f17d1fff05ac5c7f86372f559fc2376a84ac03ff8ba4889e0d87e7a354f8ff5af9ac05dfcab5bd2aa039fc0d852a44e17495f81f810dbda33a427c7",
+          "sha256": "9dd36b2bd83740b87bb30e67b989a5c68027949d0a15a43c96325ca8e52a67f5",
+          "sha1": "1e5fcc7c73c208f1e968f6c6ee49e3e7ed30e590",
+          "md5": "cf82b75e4531715e97761929b6a975e3"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "rwpp-api-ui-aero-kotlin-1.1.1-sources.jar",
+          "url": "rwpp-api-ui-aero-1.1.1-sources.jar",
+          "size": 42610,
+          "sha512": "bc2ac401702da48331b3150e4e0384bc9ec946cc0a0e42f5ffee2e84e03d7085ad17c7228910ab4bcc6522d47c17101e2a367ec1e5e0d9427d116f225037a16d",
+          "sha256": "870bf53a2246dd58717ee119124464a5fe2e36a016e05ddcf8f5cb9bbf16e515",
+          "sha1": "0f013d16b507090da67595663646b7cb01bf5318",
+          "md5": "13b3a1b1d7e823d986e581a166327cf1"
+        }
+      ]
+    },
+    {
+      "name": "releaseApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-ui-aero-android/1.1.1/rwpp-api-ui-aero-android-1.1.1.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-ui-aero-android",
+        "version": "1.1.1"
+      }
+    },
+    {
+      "name": "releaseRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-ui-aero-android/1.1.1/rwpp-api-ui-aero-android-1.1.1.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-ui-aero-android",
+        "version": "1.1.1"
+      }
+    },
+    {
+      "name": "releaseSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-ui-aero-android/1.1.1/rwpp-api-ui-aero-android-1.1.1.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-ui-aero-android",
+        "version": "1.1.1"
+      }
+    },
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-ui-aero-jvm/1.1.1/rwpp-api-ui-aero-jvm-1.1.1.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-ui-aero-jvm",
+        "version": "1.1.1"
+      }
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-ui-aero-jvm/1.1.1/rwpp-api-ui-aero-jvm-1.1.1.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-ui-aero-jvm",
+        "version": "1.1.1"
+      }
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-ui-aero-jvm/1.1.1/rwpp-api-ui-aero-jvm-1.1.1.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-ui-aero-jvm",
+        "version": "1.1.1"
+      }
+    }
+  ]
+}

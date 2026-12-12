@@ -1,0 +1,172 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../rwpp-api-ui-scrollbar/1.0.1/rwpp-api-ui-scrollbar-1.0.1.module",
+    "group": "io.github.rwpp-team",
+    "module": "rwpp-api-ui-scrollbar",
+    "version": "1.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-ui-core",
+          "version": {
+            "requires": "1.1.1"
+          }
+        },
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-ui-theme",
+          "version": {
+            "requires": "1.0.1"
+          }
+        },
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-ui-aero",
+          "version": {
+            "requires": "1.1.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "rwpp-api-ui-scrollbar-jvm-1.0.1.jar",
+          "url": "rwpp-api-ui-scrollbar-jvm-1.0.1.jar",
+          "size": 189826,
+          "sha512": "0573856bc6cd61b5c0c3d3b24ca4703a707c48f49ecd6c4616f290912807f6835a4a5e88ac09a6baa8ce2c3835f4f3f5456dc547ea0b09f79da9d172c27b8b89",
+          "sha256": "b5e0d7c26252cf0263e767a7963af01c722823a964661db9c60500d2e9fbf99d",
+          "sha1": "348414cff94f6ad7508cbadbefd93534d10da3e6",
+          "md5": "ac42850e6b8fc6322a432a4bfd446c58"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-ui-core",
+          "version": {
+            "requires": "1.1.1"
+          }
+        },
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-ui-theme",
+          "version": {
+            "requires": "1.0.1"
+          }
+        },
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-ui-aero",
+          "version": {
+            "requires": "1.1.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "rwpp-api-ui-scrollbar-jvm-1.0.1.jar",
+          "url": "rwpp-api-ui-scrollbar-jvm-1.0.1.jar",
+          "size": 189826,
+          "sha512": "0573856bc6cd61b5c0c3d3b24ca4703a707c48f49ecd6c4616f290912807f6835a4a5e88ac09a6baa8ce2c3835f4f3f5456dc547ea0b09f79da9d172c27b8b89",
+          "sha256": "b5e0d7c26252cf0263e767a7963af01c722823a964661db9c60500d2e9fbf99d",
+          "sha1": "348414cff94f6ad7508cbadbefd93534d10da3e6",
+          "md5": "ac42850e6b8fc6322a432a4bfd446c58"
+        }
+      ]
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "rwpp-api-ui-scrollbar-jvm-1.0.1-sources.jar",
+          "url": "rwpp-api-ui-scrollbar-jvm-1.0.1-sources.jar",
+          "size": 31354,
+          "sha512": "435619083530bd32dcdbdb0213aa4be645b3a29a5842463c682867490ebe05e6f7d7bc8ba09fe093e49a264871274eafbc1c843854bed30abb8870fed14a5648",
+          "sha256": "f1b7dc822fd4eb189d0ebc1f17c763b18d565328100539223af19cbe5b8dce3a",
+          "sha1": "68949909e17bc1b087d1c12a9ce746f1e4747cbb",
+          "md5": "fa630c579bd0268b6219607c661f04db"
+        }
+      ]
+    }
+  ]
+}

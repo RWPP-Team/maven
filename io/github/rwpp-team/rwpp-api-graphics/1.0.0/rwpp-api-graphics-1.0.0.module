@@ -1,0 +1,160 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.rwpp-team",
+    "module": "rwpp-api-graphics",
+    "version": "1.0.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "rwpp-api-graphics-metadata-1.0.0.jar",
+          "url": "rwpp-api-graphics-1.0.0.jar",
+          "size": 4712,
+          "sha512": "709f82118e79c09844f0018f16ac3ca02771e60d2468a73ebe96fd33b920c95464f439fb7f2bb43f6c920549cdc307ee05ad9947c915718cde2fcbd90eb6b31f",
+          "sha256": "2af09cddaa65145ae5bbef1d59d623f4abf7e10853b9064ce247e71f011cde48",
+          "sha1": "41d8655a01187c051e16daa56ec0ce866c258e48",
+          "md5": "be584f6362ac3aee636fe32fa5e586db"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "rwpp-api-graphics-kotlin-1.0.0-sources.jar",
+          "url": "rwpp-api-graphics-1.0.0-sources.jar",
+          "size": 12176,
+          "sha512": "9bc1e2afd2242ea4150a62825ece1b745ffc20ddb26956dab779d1ab27c575fd22f1fbab99e775ccaa55b6289ed0781badd31a92585fff59e7fbb310365def56",
+          "sha256": "df1e52a07068cfdd094e581ad2825871ec78ea9f28d4ea6c626be3604578beb5",
+          "sha1": "8d32c77c804ff4bb7a59d9c95fb5a35a9e0b1051",
+          "md5": "ac7679f77aca948c5131acbf74670370"
+        }
+      ]
+    },
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-graphics-android/1.0.0/rwpp-api-graphics-android-1.0.0.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-graphics-android",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-graphics-android/1.0.0/rwpp-api-graphics-android-1.0.0.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-graphics-android",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-graphics-android/1.0.0/rwpp-api-graphics-android-1.0.0.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-graphics-android",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-graphics-jvm/1.0.0/rwpp-api-graphics-jvm-1.0.0.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-graphics-jvm",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-graphics-jvm/1.0.0/rwpp-api-graphics-jvm-1.0.0.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-graphics-jvm",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-graphics-jvm/1.0.0/rwpp-api-graphics-jvm-1.0.0.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-graphics-jvm",
+        "version": "1.0.0"
+      }
+    }
+  ]
+}

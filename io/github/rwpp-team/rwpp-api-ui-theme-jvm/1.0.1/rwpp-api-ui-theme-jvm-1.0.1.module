@@ -1,0 +1,144 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../rwpp-api-ui-theme/1.0.1/rwpp-api-ui-theme-1.0.1.module",
+    "group": "io.github.rwpp-team",
+    "module": "rwpp-api-ui-theme",
+    "version": "1.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-ui-core",
+          "version": {
+            "requires": "1.1.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.material3",
+          "module": "material3",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.components",
+          "module": "components-resources",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "rwpp-api-ui-theme-jvm-1.0.1.jar",
+          "url": "rwpp-api-ui-theme-jvm-1.0.1.jar",
+          "size": 596409,
+          "sha512": "28023818d207055d4b9aab627c871ff78a9414896b938ae5cad4cf6bff9b96496da2eb5c679e4aa3b94e589917f993fca76fee8da6b296ec261149011c4b43b7",
+          "sha256": "11d313de3fbbda6c7142943a92d478460d1ca5e3a4f25f1473aad98e6b9b64c0",
+          "sha1": "44e045169fdd7efe415da453d9dbaf2f542e8f24",
+          "md5": "3e754b0abffc4fb4dbd8612cb03a2ff9"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-ui-core",
+          "version": {
+            "requires": "1.1.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.material3",
+          "module": "material3",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.components",
+          "module": "components-resources",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "rwpp-api-ui-theme-jvm-1.0.1.jar",
+          "url": "rwpp-api-ui-theme-jvm-1.0.1.jar",
+          "size": 596409,
+          "sha512": "28023818d207055d4b9aab627c871ff78a9414896b938ae5cad4cf6bff9b96496da2eb5c679e4aa3b94e589917f993fca76fee8da6b296ec261149011c4b43b7",
+          "sha256": "11d313de3fbbda6c7142943a92d478460d1ca5e3a4f25f1473aad98e6b9b64c0",
+          "sha1": "44e045169fdd7efe415da453d9dbaf2f542e8f24",
+          "md5": "3e754b0abffc4fb4dbd8612cb03a2ff9"
+        }
+      ]
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "rwpp-api-ui-theme-jvm-1.0.1-sources.jar",
+          "url": "rwpp-api-ui-theme-jvm-1.0.1-sources.jar",
+          "size": 14860,
+          "sha512": "589ded1e99c04d1b1efcaccfa19e400b6cb5ebb812c80bf50562ccb60cee8b8e5e7bfc129ab5e7f88f602a03d05576dffa3f7cdd013f3a0302362c9d1f3812a7",
+          "sha256": "eb223fb43d5dab2cc4632e5068fad9a63bfc34154a0832b555224fcbcfa2b414",
+          "sha1": "89b253b7f6dd7e1ea17db554a08a0f0cf27408a8",
+          "md5": "f2d38c96511a6a97c9d062f763db1fc1"
+        }
+      ]
+    }
+  ]
+}

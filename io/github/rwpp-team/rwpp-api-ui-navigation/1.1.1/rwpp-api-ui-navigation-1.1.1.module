@@ -1,0 +1,197 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.rwpp-team",
+    "module": "rwpp-api-ui-navigation",
+    "version": "1.1.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-ui-core",
+          "version": {
+            "requires": "1.1.1"
+          }
+        },
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-ui-theme",
+          "version": {
+            "requires": "1.0.1"
+          }
+        },
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-ui-aero",
+          "version": {
+            "requires": "1.1.1"
+          }
+        },
+        {
+          "group": "io.insert-koin",
+          "module": "koin-compose",
+          "version": {
+            "requires": "4.2.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "rwpp-api-ui-navigation-metadata-1.1.1.jar",
+          "url": "rwpp-api-ui-navigation-1.1.1.jar",
+          "size": 4767,
+          "sha512": "5ffbe25192535b9752a5c62ae7b34a63777c8be54495305abaaac0e126c10e55d59327e1d2ec26b141592e9b3baddda8f43052986aa27494f80449078ec0486b",
+          "sha256": "f7059d33e6aafdb5507648292cbba78f312d1e9a5c0967eaa84a651f63642498",
+          "sha1": "03fdf611717dd9d031c896558781b18729d9d2d8",
+          "md5": "1737db6f9e32ae7ef143c89af2cf225d"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "rwpp-api-ui-navigation-kotlin-1.1.1-sources.jar",
+          "url": "rwpp-api-ui-navigation-1.1.1-sources.jar",
+          "size": 7097,
+          "sha512": "66f7c129ee37ee9a7b9ac127ed8e415564a9150c7396b6bd796f910fa1c7c17c03234255d23b5c430eab63387ca99fbe778a27877c923d727b7f86875095ad03",
+          "sha256": "2e8c2d82acad6534494e7bd34d54c587d0cb57be12ffb86151875e399d7d65f0",
+          "sha1": "2d6fee022371a2f609e812304a2553d8c9980f32",
+          "md5": "060df29d3533ce98cc244587e00253cc"
+        }
+      ]
+    },
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-ui-navigation-android/1.1.1/rwpp-api-ui-navigation-android-1.1.1.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-ui-navigation-android",
+        "version": "1.1.1"
+      }
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-ui-navigation-android/1.1.1/rwpp-api-ui-navigation-android-1.1.1.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-ui-navigation-android",
+        "version": "1.1.1"
+      }
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-ui-navigation-android/1.1.1/rwpp-api-ui-navigation-android-1.1.1.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-ui-navigation-android",
+        "version": "1.1.1"
+      }
+    },
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-ui-navigation-jvm/1.1.1/rwpp-api-ui-navigation-jvm-1.1.1.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-ui-navigation-jvm",
+        "version": "1.1.1"
+      }
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-ui-navigation-jvm/1.1.1/rwpp-api-ui-navigation-jvm-1.1.1.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-ui-navigation-jvm",
+        "version": "1.1.1"
+      }
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-ui-navigation-jvm/1.1.1/rwpp-api-ui-navigation-jvm-1.1.1.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-ui-navigation-jvm",
+        "version": "1.1.1"
+      }
+    }
+  ]
+}

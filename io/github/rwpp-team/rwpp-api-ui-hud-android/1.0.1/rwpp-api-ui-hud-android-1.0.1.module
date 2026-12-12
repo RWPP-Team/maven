@@ -1,0 +1,158 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../rwpp-api-ui-hud/1.0.1/rwpp-api-ui-hud-1.0.1.module",
+    "group": "io.github.rwpp-team",
+    "module": "rwpp-api-ui-hud",
+    "version": "1.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-ui-core",
+          "version": {
+            "requires": "1.1.1"
+          }
+        },
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-ui-theme",
+          "version": {
+            "requires": "1.0.1"
+          }
+        },
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-ui-aero",
+          "version": {
+            "requires": "1.1.1"
+          }
+        },
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-game",
+          "version": {
+            "requires": "1.2.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "rwpp-api-ui-hud.aar",
+          "url": "rwpp-api-ui-hud-android-1.0.1.aar",
+          "size": 19208,
+          "sha512": "664ad9fa346552b78b9fd9f481b67fb0614502455d1740f67c8ffe7b100cbef643403589ee25cd18b136ba366ae440f44476b34f72fd9d1c0b0130cda157a2b0",
+          "sha256": "c26ad0830fb3906f2eb33cec7e96026164654eb809235466f8c7ebef343ca073",
+          "sha1": "96e13ed10d88b1a98616ecd02a640ad2459d6132",
+          "md5": "78f407081877d047e908e93053e0081b"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-ui-core",
+          "version": {
+            "requires": "1.1.1"
+          }
+        },
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-ui-theme",
+          "version": {
+            "requires": "1.0.1"
+          }
+        },
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-ui-aero",
+          "version": {
+            "requires": "1.1.1"
+          }
+        },
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-game",
+          "version": {
+            "requires": "1.2.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "rwpp-api-ui-hud.aar",
+          "url": "rwpp-api-ui-hud-android-1.0.1.aar",
+          "size": 19208,
+          "sha512": "664ad9fa346552b78b9fd9f481b67fb0614502455d1740f67c8ffe7b100cbef643403589ee25cd18b136ba366ae440f44476b34f72fd9d1c0b0130cda157a2b0",
+          "sha256": "c26ad0830fb3906f2eb33cec7e96026164654eb809235466f8c7ebef343ca073",
+          "sha1": "96e13ed10d88b1a98616ecd02a640ad2459d6132",
+          "md5": "78f407081877d047e908e93053e0081b"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "rwpp-api-ui-hud-android-1.0.1-sources.jar",
+          "url": "rwpp-api-ui-hud-android-1.0.1-sources.jar",
+          "size": 6592,
+          "sha512": "8bbfd57376aa7e50131acfe7dd9905f0d474d5047731aa2b19e6132339c2b2261e2b3511dc8ea213cdd8753f3041d62c6e9307ba001fb1384388cfd0331f9914",
+          "sha256": "285e1860f834390df0e2b0b6dea2ef7d5d42c9f0d072f0efd51c301e2663a247",
+          "sha1": "46cf91a94578275cdecc4646ee8b5f2d250ee5a9",
+          "md5": "c71c075f871fa33819cdeb00d538bb8d"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.rwpp-team",
+    "module": "rwpp-api-map",
+    "version": "1.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-core",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "rwpp-api-map-metadata-1.0.1.jar",
+          "url": "rwpp-api-map-1.0.1.jar",
+          "size": 4759,
+          "sha512": "240b5b83870372ae49c9ea1667fc545cd69ae7b1c0112efeef0e739479fe3b98a6a356fa0a8f66c1d83e9369a2997082fea619010694b9ed0f55948df5306736",
+          "sha256": "0862e70014a94c87d1544ef8d31818d1edf5ae86cedd001cba6ed314b8bde54f",
+          "sha1": "c091881c09b52f59abc7d44769fbee9cbb533394",
+          "md5": "597ffeef2618df137b3f964484d49f68"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "rwpp-api-map-kotlin-1.0.1-sources.jar",
+          "url": "rwpp-api-map-1.0.1-sources.jar",
+          "size": 25275,
+          "sha512": "4fd73fb46d026ae0c1960ed0b3b86ebef2d3102c2333eeb182a879b5eb4016461008e0fdfa791367b4f55825c5b43b63ae294b29b85a522d412d4e1ffa8709e9",
+          "sha256": "6d5bc130ec65e5359cbdf8b8865c41c6743106dae1d59e144192b57f6e2a1e75",
+          "sha1": "ab0d4b9c8e237d1bb2edf1014d2836085c8a23fc",
+          "md5": "c21b67c3847ea23d3cc7fc360eef9d60"
+        }
+      ]
+    },
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-map-android/1.0.1/rwpp-api-map-android-1.0.1.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-map-android",
+        "version": "1.0.1"
+      }
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-map-android/1.0.1/rwpp-api-map-android-1.0.1.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-map-android",
+        "version": "1.0.1"
+      }
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-map-android/1.0.1/rwpp-api-map-android-1.0.1.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-map-android",
+        "version": "1.0.1"
+      }
+    },
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-map-jvm/1.0.1/rwpp-api-map-jvm-1.0.1.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-map-jvm",
+        "version": "1.0.1"
+      }
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-map-jvm/1.0.1/rwpp-api-map-jvm-1.0.1.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-map-jvm",
+        "version": "1.0.1"
+      }
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-map-jvm/1.0.1/rwpp-api-map-jvm-1.0.1.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-map-jvm",
+        "version": "1.0.1"
+      }
+    }
+  ]
+}

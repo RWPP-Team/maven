@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../rwpp-api-extension/1.0.0/rwpp-api-extension-1.0.0.module",
+    "group": "io.github.rwpp-team",
+    "module": "rwpp-api-extension",
+    "version": "1.0.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-core",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "rwpp-api-extension-jvm-1.0.0.jar",
+          "url": "rwpp-api-extension-jvm-1.0.0.jar",
+          "size": 96258,
+          "sha512": "dfe99b15ca44bee1ec23f964527209e632d387f04c485e217e96b43b5ce35775684e2ffd2aac9cf48d50923dc77e5d43905c17515482cfb3ad7b210668e09414",
+          "sha256": "3fd99840198b1c44fd5928143092f9aa33b6160ef186e3e2148cdbaf2e23462e",
+          "sha1": "b4f1099eb5ddcf94743419db2e33cf8bb9135480",
+          "md5": "bfff2bc2d6b7fd449c00902d23fbab43"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-core",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "rwpp-api-extension-jvm-1.0.0.jar",
+          "url": "rwpp-api-extension-jvm-1.0.0.jar",
+          "size": 96258,
+          "sha512": "dfe99b15ca44bee1ec23f964527209e632d387f04c485e217e96b43b5ce35775684e2ffd2aac9cf48d50923dc77e5d43905c17515482cfb3ad7b210668e09414",
+          "sha256": "3fd99840198b1c44fd5928143092f9aa33b6160ef186e3e2148cdbaf2e23462e",
+          "sha1": "b4f1099eb5ddcf94743419db2e33cf8bb9135480",
+          "md5": "bfff2bc2d6b7fd449c00902d23fbab43"
+        }
+      ]
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "rwpp-api-extension-jvm-1.0.0-sources.jar",
+          "url": "rwpp-api-extension-jvm-1.0.0-sources.jar",
+          "size": 11125,
+          "sha512": "8b55379282a52883fe15ddc727ab36527484476e0be723c0db42da244759deeb286b2572a9ea39872c80c5c0285da877199ed20c047a0f1e6ed8afabfcf73a96",
+          "sha256": "538d54d1dc71db2549976343beb1e221f1e4db72162e32ba4831a0bcd97ceb2c",
+          "sha1": "ea9eb0a4af989d479fd7ef0ed2b7836261aa0103",
+          "md5": "803bd70a0ddd0133b29411bb1b5a9d04"
+        }
+      ]
+    }
+  ]
+}

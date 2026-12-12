@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../rwpp-api-command/1.0.0/rwpp-api-command-1.0.0.module",
+    "group": "io.github.rwpp-team",
+    "module": "rwpp-api-command",
+    "version": "1.0.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-core",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-event",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "rwpp-api-command.aar",
+          "url": "rwpp-api-command-android-1.0.0.aar",
+          "size": 31894,
+          "sha512": "399855ce467913b045dd96e5f43af8cf994fe6cc32ba7cb12b995aedd7a4c49c1e3b764a22ea6ff2e4a9ed21bbf3270ea9a8820cb831c5c92934e327de5b54f0",
+          "sha256": "877cf87bdb62620740124b2935a05882a00a1a493418f90419539f8b9979457f",
+          "sha1": "3837f745eb1712807f57af574780eef2f1b5a069",
+          "md5": "5857a25771737010a5df473ca9ba73cb"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-core",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-event",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "rwpp-api-command.aar",
+          "url": "rwpp-api-command-android-1.0.0.aar",
+          "size": 31894,
+          "sha512": "399855ce467913b045dd96e5f43af8cf994fe6cc32ba7cb12b995aedd7a4c49c1e3b764a22ea6ff2e4a9ed21bbf3270ea9a8820cb831c5c92934e327de5b54f0",
+          "sha256": "877cf87bdb62620740124b2935a05882a00a1a493418f90419539f8b9979457f",
+          "sha1": "3837f745eb1712807f57af574780eef2f1b5a069",
+          "md5": "5857a25771737010a5df473ca9ba73cb"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "rwpp-api-command-android-1.0.0-sources.jar",
+          "url": "rwpp-api-command-android-1.0.0-sources.jar",
+          "size": 7743,
+          "sha512": "9e16382f57e2a9143a256f1bd517d54087469b91ebfaed6494112d8c47346725cbc423cec5920271b746dbf2bb663c865fef03ddb0c50131dcbc298f632cd95f",
+          "sha256": "12c69b9ef5a3f205a53849052e047b99e98bd78874d4b0903ebd22794b84b0cf",
+          "sha1": "548538ad60c35292c4bd07731b3328d550d818cb",
+          "md5": "1d6a7e50b7569890cc173b4db64eb1b8"
+        }
+      ]
+    }
+  ]
+}

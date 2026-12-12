@@ -1,0 +1,183 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.rwpp-team",
+    "module": "rwpp-api-coroutines",
+    "version": "1.0.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-core",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "rwpp-api-coroutines-metadata-1.0.0.jar",
+          "url": "rwpp-api-coroutines-1.0.0.jar",
+          "size": 4759,
+          "sha512": "240b5b83870372ae49c9ea1667fc545cd69ae7b1c0112efeef0e739479fe3b98a6a356fa0a8f66c1d83e9369a2997082fea619010694b9ed0f55948df5306736",
+          "sha256": "0862e70014a94c87d1544ef8d31818d1edf5ae86cedd001cba6ed314b8bde54f",
+          "sha1": "c091881c09b52f59abc7d44769fbee9cbb533394",
+          "md5": "597ffeef2618df137b3f964484d49f68"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "rwpp-api-coroutines-kotlin-1.0.0-sources.jar",
+          "url": "rwpp-api-coroutines-1.0.0-sources.jar",
+          "size": 6881,
+          "sha512": "2150fe415672307145165a67c082c930874299e1ac8ee6d843563f9c0c22d8b622f66297337a3d68d6ba1b457abe107c53feb1c54c65ac5ed7292e501ecfbe2c",
+          "sha256": "8cdf19a81cbeec5c2ae742c9fb23d2c5154733118a9ba7965a71da5bfc419c1b",
+          "sha1": "c5081658e7df42bcfcb16a3c08c0e47e55c5ac36",
+          "md5": "925380258383201ae05ffa49b341140e"
+        }
+      ]
+    },
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-coroutines-android/1.0.0/rwpp-api-coroutines-android-1.0.0.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-coroutines-android",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-coroutines-android/1.0.0/rwpp-api-coroutines-android-1.0.0.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-coroutines-android",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-coroutines-android/1.0.0/rwpp-api-coroutines-android-1.0.0.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-coroutines-android",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-coroutines-jvm/1.0.0/rwpp-api-coroutines-jvm-1.0.0.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-coroutines-jvm",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-coroutines-jvm/1.0.0/rwpp-api-coroutines-jvm-1.0.0.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-coroutines-jvm",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-coroutines-jvm/1.0.0/rwpp-api-coroutines-jvm-1.0.0.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-coroutines-jvm",
+        "version": "1.0.0"
+      }
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../rwpp-api-coroutines/1.0.0/rwpp-api-coroutines-1.0.0.module",
+    "group": "io.github.rwpp-team",
+    "module": "rwpp-api-coroutines",
+    "version": "1.0.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-core",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "rwpp-api-coroutines.aar",
+          "url": "rwpp-api-coroutines-android-1.0.0.aar",
+          "size": 33406,
+          "sha512": "2335106edb1f1026141a25fe2e5c2ae351af17ca24377baeb73752eff9715cc9c604dcd0f6f05ab5369f05a39d8932b98ecf412695380136512a3f2afb065dd7",
+          "sha256": "26f9a637b9dd6430f23d0c129cd355793c718bf8486e25341aca1cf10328a2eb",
+          "sha1": "ef8c120c392287d9c95d7a0aaca97ba0b16538a1",
+          "md5": "c2a379cd6da36373f2310fd679886f00"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-core",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "rwpp-api-coroutines.aar",
+          "url": "rwpp-api-coroutines-android-1.0.0.aar",
+          "size": 33406,
+          "sha512": "2335106edb1f1026141a25fe2e5c2ae351af17ca24377baeb73752eff9715cc9c604dcd0f6f05ab5369f05a39d8932b98ecf412695380136512a3f2afb065dd7",
+          "sha256": "26f9a637b9dd6430f23d0c129cd355793c718bf8486e25341aca1cf10328a2eb",
+          "sha1": "ef8c120c392287d9c95d7a0aaca97ba0b16538a1",
+          "md5": "c2a379cd6da36373f2310fd679886f00"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "rwpp-api-coroutines-android-1.0.0-sources.jar",
+          "url": "rwpp-api-coroutines-android-1.0.0-sources.jar",
+          "size": 9167,
+          "sha512": "e00d15f81489c03d77e03a2b9ad394c4b3f52ebbc837c898a7b7c11cd70cba9d8dcfeba7ad7877c215543994130ae07ca37d6bec97a386a5b776eec8cd12021e",
+          "sha256": "62e7ca3dd055ad0b9abe84ebbe65648e1327a43e19547febb0760143b9449551",
+          "sha1": "1c111e9dbf865cf8a163e20571e33598d285a848",
+          "md5": "a2353dec189a10f0b30b1967b6b083de"
+        }
+      ]
+    }
+  ]
+}

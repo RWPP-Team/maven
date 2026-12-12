@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../rwpp-api-map/1.0.1/rwpp-api-map-1.0.1.module",
+    "group": "io.github.rwpp-team",
+    "module": "rwpp-api-map",
+    "version": "1.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-core",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "rwpp-api-map.aar",
+          "url": "rwpp-api-map-android-1.0.1.aar",
+          "size": 115272,
+          "sha512": "825b82d62c75561109c2a18d562b73b4a745ef7a043ae226bd6217043b10eea86c205f8667ff7846d731efdf6636ff0109f5807bd1f3cf8228105a2a0e0b7e97",
+          "sha256": "380483467af0b5126ae3fdfe6907fc069e86027bb7a18de045741f786d3e2001",
+          "sha1": "096f39f6cc3975df4cfa80862b95db31aa683c60",
+          "md5": "1da7cbb883be748bf10957b857d5663c"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-core",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "rwpp-api-map.aar",
+          "url": "rwpp-api-map-android-1.0.1.aar",
+          "size": 115272,
+          "sha512": "825b82d62c75561109c2a18d562b73b4a745ef7a043ae226bd6217043b10eea86c205f8667ff7846d731efdf6636ff0109f5807bd1f3cf8228105a2a0e0b7e97",
+          "sha256": "380483467af0b5126ae3fdfe6907fc069e86027bb7a18de045741f786d3e2001",
+          "sha1": "096f39f6cc3975df4cfa80862b95db31aa683c60",
+          "md5": "1da7cbb883be748bf10957b857d5663c"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "rwpp-api-map-android-1.0.1-sources.jar",
+          "url": "rwpp-api-map-android-1.0.1-sources.jar",
+          "size": 27142,
+          "sha512": "e7c76772ed425403a26dc644921eb92bcde0fdb886d0afe85c102787973c089d82c4895db1b78ab5b67c0def952d5cb69aaee0f07a27ab69d8d3f61f78846c4f",
+          "sha256": "60a30dbd0ba772f963702db696ad2ddca61dffc7fa770bc679c16fff9f88aa8a",
+          "sha1": "f2c852ab7950d0983c5a6f26fd02e34d49572452",
+          "md5": "aff0347d5086425c5ab29e6b5da8fd43"
+        }
+      ]
+    }
+  ]
+}

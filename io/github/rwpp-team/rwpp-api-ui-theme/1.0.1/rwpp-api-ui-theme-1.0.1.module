@@ -1,0 +1,188 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.rwpp-team",
+    "module": "rwpp-api-ui-theme",
+    "version": "1.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-ui-core",
+          "version": {
+            "requires": "1.1.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.material3",
+          "module": "material3",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.components",
+          "module": "components-resources",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "rwpp-api-ui-theme-metadata-1.0.1.jar",
+          "url": "rwpp-api-ui-theme-1.0.1.jar",
+          "size": 4781,
+          "sha512": "b0763d64dd5ae4f72e21d0f8f5af499d0dc2c43b1f208ee2942f1afa49fe7eb99041bb5f7af42d5a56ab60fa08b0b17ce541570c9cd00529ccc88d437b5aeea3",
+          "sha256": "25f53ea8472ea3a2be58e29be71cf6a480d894dc03a30c17a820c3a5a2af3900",
+          "sha1": "57962221c3030c324fdf7d56d0b9f87bf6a38316",
+          "md5": "11b9060092d91d91194b6e10e526f7f8"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "rwpp-api-ui-theme-kotlin-1.0.1-sources.jar",
+          "url": "rwpp-api-ui-theme-1.0.1-sources.jar",
+          "size": 13290,
+          "sha512": "6cf5e44d267ff8bf200d3e95ab0611e9ec5c19a8246529fb16f5d41eea342e523ad5bdce5e8bd103c0d997e521d0599f254de089fa0b89ead183237be34e2b80",
+          "sha256": "9e4cc7d836b6fd066a67a9659d302d49591ee09114422aa1b97679130fc5330a",
+          "sha1": "9737dac7d38c71471228608b1b2f4ec24ea7d32f",
+          "md5": "4dd650976f21b60a45ab576441a32076"
+        }
+      ]
+    },
+    {
+      "name": "releaseApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-ui-theme-android/1.0.1/rwpp-api-ui-theme-android-1.0.1.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-ui-theme-android",
+        "version": "1.0.1"
+      }
+    },
+    {
+      "name": "releaseRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-ui-theme-android/1.0.1/rwpp-api-ui-theme-android-1.0.1.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-ui-theme-android",
+        "version": "1.0.1"
+      }
+    },
+    {
+      "name": "releaseSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-ui-theme-android/1.0.1/rwpp-api-ui-theme-android-1.0.1.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-ui-theme-android",
+        "version": "1.0.1"
+      }
+    },
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-ui-theme-jvm/1.0.1/rwpp-api-ui-theme-jvm-1.0.1.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-ui-theme-jvm",
+        "version": "1.0.1"
+      }
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-ui-theme-jvm/1.0.1/rwpp-api-ui-theme-jvm-1.0.1.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-ui-theme-jvm",
+        "version": "1.0.1"
+      }
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-ui-theme-jvm/1.0.1/rwpp-api-ui-theme-jvm-1.0.1.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-ui-theme-jvm",
+        "version": "1.0.1"
+      }
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.rwpp-team",
+    "module": "rwpp-api-ui-hud",
+    "version": "1.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-ui-core",
+          "version": {
+            "requires": "1.1.1"
+          }
+        },
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-ui-theme",
+          "version": {
+            "requires": "1.0.1"
+          }
+        },
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-ui-aero",
+          "version": {
+            "requires": "1.1.1"
+          }
+        },
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwpp-api-game",
+          "version": {
+            "requires": "1.2.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "rwpp-api-ui-hud-metadata-1.0.1.jar",
+          "url": "rwpp-api-ui-hud-1.0.1.jar",
+          "size": 4761,
+          "sha512": "e7bd9dbb85abc731cb1c1ab733116032542f0ed7d47bbd67b17c21d47fe7b71316b437a2dc894ffd77080df41e90796c2ca9be265f86ea0d0bf7291f871f963a",
+          "sha256": "76b09aeb3d74dab07203d719cda4736d324fe3f5b26ce6b5f5f91ef6fb6ebb94",
+          "sha1": "b2f7d607d978f0b8fe806c89e50034dcbc07ee3a",
+          "md5": "7abc0d4fb0afbf02d5a6cd2e9ee9dd6f"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "rwpp-api-ui-hud-kotlin-1.0.1-sources.jar",
+          "url": "rwpp-api-ui-hud-1.0.1-sources.jar",
+          "size": 4002,
+          "sha512": "715a9dbab429d21753ee5ff9830871de61f43fabf56361c0a679bc0a09216099bcc7d55202f37f1de836aeba3db4b3e580732065e5d67503f97aa4c1e6328803",
+          "sha256": "239c9d08e99b1d5b57b4346e6a742abc7ddd95004c285560115cea3fce2060d3",
+          "sha1": "4fe65ac9b00954be9270942a9d48a5bd24ccf9a6",
+          "md5": "0ca8fbd4dc91f06981ac134b0cc98005"
+        }
+      ]
+    },
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-ui-hud-android/1.0.1/rwpp-api-ui-hud-android-1.0.1.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-ui-hud-android",
+        "version": "1.0.1"
+      }
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-ui-hud-android/1.0.1/rwpp-api-ui-hud-android-1.0.1.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-ui-hud-android",
+        "version": "1.0.1"
+      }
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-ui-hud-android/1.0.1/rwpp-api-ui-hud-android-1.0.1.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-ui-hud-android",
+        "version": "1.0.1"
+      }
+    },
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-ui-hud-jvm/1.0.1/rwpp-api-ui-hud-jvm-1.0.1.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-ui-hud-jvm",
+        "version": "1.0.1"
+      }
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-ui-hud-jvm/1.0.1/rwpp-api-ui-hud-jvm-1.0.1.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-ui-hud-jvm",
+        "version": "1.0.1"
+      }
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../rwpp-api-ui-hud-jvm/1.0.1/rwpp-api-ui-hud-jvm-1.0.1.module",
+        "group": "io.github.rwpp-team",
+        "module": "rwpp-api-ui-hud-jvm",
+        "version": "1.0.1"
+      }
+    }
+  ]
+}

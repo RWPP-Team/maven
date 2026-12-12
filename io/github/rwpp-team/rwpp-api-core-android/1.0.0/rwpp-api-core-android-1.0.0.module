@@ -1,0 +1,179 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../rwpp-api-core/1.0.0/rwpp-api-core-1.0.0.module",
+    "group": "io.github.rwpp-team",
+    "module": "rwpp-api-core",
+    "version": "1.0.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwml-core",
+          "version": {
+            "requires": "1.0.5"
+          }
+        },
+        {
+          "group": "io.insert-koin",
+          "module": "koin-core",
+          "version": {
+            "requires": "4.2.2"
+          }
+        },
+        {
+          "group": "io.insert-koin",
+          "module": "koin-annotations",
+          "version": {
+            "requires": "4.2.2"
+          }
+        },
+        {
+          "group": "org.slf4j",
+          "module": "slf4j-api",
+          "version": {
+            "requires": "2.0.20"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-reflect",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "li.songe",
+          "module": "codeorigin",
+          "version": {
+            "requires": "0.2.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "rwpp-api-core.aar",
+          "url": "rwpp-api-core-android-1.0.0.aar",
+          "size": 22013,
+          "sha512": "a4d638a9c78aad1dfabdd028b3ba16d1e94e65f68723490eb44a5c70ee2c3f0d25ff98bc79be21bcae4ec8d682e6867600b202547f0a9995bd64e6c0d9e82a72",
+          "sha256": "e6b3ebca77211e82f192beb8be167ba256a985af74b0eef32a3c81faa3e2528b",
+          "sha1": "522c1ed0cce0ae077a75c2f1d1600fe674fed897",
+          "md5": "bfae788f3320b49305bd34285c5c64b4"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.rwpp-team",
+          "module": "rwml-core",
+          "version": {
+            "requires": "1.0.5"
+          }
+        },
+        {
+          "group": "io.insert-koin",
+          "module": "koin-core",
+          "version": {
+            "requires": "4.2.2"
+          }
+        },
+        {
+          "group": "io.insert-koin",
+          "module": "koin-annotations",
+          "version": {
+            "requires": "4.2.2"
+          }
+        },
+        {
+          "group": "org.slf4j",
+          "module": "slf4j-api",
+          "version": {
+            "requires": "2.0.20"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-reflect",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "li.songe",
+          "module": "codeorigin",
+          "version": {
+            "requires": "0.2.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "rwpp-api-core.aar",
+          "url": "rwpp-api-core-android-1.0.0.aar",
+          "size": 22013,
+          "sha512": "a4d638a9c78aad1dfabdd028b3ba16d1e94e65f68723490eb44a5c70ee2c3f0d25ff98bc79be21bcae4ec8d682e6867600b202547f0a9995bd64e6c0d9e82a72",
+          "sha256": "e6b3ebca77211e82f192beb8be167ba256a985af74b0eef32a3c81faa3e2528b",
+          "sha1": "522c1ed0cce0ae077a75c2f1d1600fe674fed897",
+          "md5": "bfae788f3320b49305bd34285c5c64b4"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "rwpp-api-core-android-1.0.0-sources.jar",
+          "url": "rwpp-api-core-android-1.0.0-sources.jar",
+          "size": 9400,
+          "sha512": "ed03c96450a2dec83ce29efba21fcc3ce77bb77fb19a48c0125123ef82755d6accb62a04e95b37664fd8036c42e7df7e238e77163b5b733aec0a155b12a33ac1",
+          "sha256": "3f972465d2e2ef3fc648e187ecf0ce8d30e1fe0a1d18bd184b2f2abf9d83585a",
+          "sha1": "4aa4663fc18029a57812c3773846d5f1590ff2e2",
+          "md5": "2b7a4089872a2fd9b66734f3fdc7cc37"
+        }
+      ]
+    }
+  ]
+}
